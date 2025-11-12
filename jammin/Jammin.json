@@ -1,0 +1,196 @@
+[
+  {
+    "id": 0,
+    "nombre": "Director1",
+    "contrasenna": "user0pass",
+    "machinesDirector": [
+      { "id": 0, "lugar": "Ubicacion 0", "bRed": false, "iBlue": 0, "iYellow": 0 },
+      { "id": 1, "lugar": "Ubicacion 1", "bRed": false, "iBlue": 0, "iYellow": 0 },
+      { "id": 2, "lugar": "Ubicacion 2", "bRed": false, "iBlue": 0, "iYellow": 0 }
+    ],
+    "rol": "Director"
+  },
+  {
+    "id": 1,
+    "nombre": "Director2",
+    "contrasenna": "user1pass",
+    "machinesDirector": [
+      { "id": 3, "lugar": "Ubicacion 3", "bRed": false, "iBlue": 0, "iYellow": 0 },
+      { "id": 4, "lugar": "Ubicacion 4", "bRed": false, "iBlue": 0, "iYellow": 0 },
+      { "id": 5, "lugar": "Ubicacion 5", "bRed": false, "iBlue": 0, "iYellow": 0 }
+    ],
+    "rol": "Director"
+  },
+  {
+    "id": 2,
+    "nombre": "Director3",
+    "contrasenna": "user2pass",
+    "machinesDirector": [
+      { "id": 6, "lugar": "Ubicacion 6", "bRed": false, "iBlue": 0, "iYellow": 0 },
+      { "id": 7, "lugar": "Ubicacion 7", "bRed": false, "iBlue": 0, "iYellow": 0 },
+      { "id": 8, "lugar": "Ubicacion 8", "bRed": false, "iBlue": 0, "iYellow": 0 }
+    ],
+    "rol": "Director"
+  },
+  {
+    "id": 10,
+    "nombre": "Manager1",
+    "contrasenna": "user10pass",
+    "machine": { "id": 0, "lugar": "Ubicacion 0", "bRed": false, "iBlue": 0, "iYellow": 0 },
+    "rol": "Manager"
+  },
+  {
+    "id": 11,
+    "nombre": "Manager2",
+    "contrasenna": "user11pass",
+    "machine": { "id": 1, "lugar": "Ubicacion 1", "bRed": false, "iBlue": 0, "iYellow": 0 },
+    "rol": "Manager"
+  },
+  {
+    "id": 12,
+    "nombre": "Manager3",
+    "contrasenna": "user12pass",
+    "machine": { "id": 2, "lugar": "Ubicacion 2", "bRed": false, "iBlue": 0, "iYellow": 0 },
+    "rol": "Manager"
+  },
+  {
+    "id": 13,
+    "nombre": "Manager4",
+    "contrasenna": "user13pass",
+    "machine": { "id": 3, "lugar": "Ubicacion 3", "bRed": false, "iBlue": 0, "iYellow": 0 },
+    "rol": "Manager"
+  },
+  {
+    "id": 14,
+    "nombre": "Manager5",
+    "contrasenna": "user14pass",
+    "machine": { "id": 4, "lugar": "Ubicacion 4", "bRed": false, "iBlue": 0, "iYellow": 0 },
+    "rol": "Manager"
+  },
+  {
+    "id": 15,
+    "nombre": "Manager6",
+    "contrasenna": "user15pass",
+    "machine": { "id": 5, "lugar": "Ubicacion 5", "bRed": false, "iBlue": 0, "iYellow": 0 },
+    "rol": "Manager"
+  },
+  {
+    "id": 16,
+    "nombre": "Manager7",
+    "contrasenna": "user16pass",
+    "machine": { "id": 6, "lugar": "Ubicacion 6", "bRed": false, "iBlue": 0, "iYellow": 0 },
+    "rol": "Manager"
+  },
+  {
+    "id": 17,
+    "nombre": "Manager8",
+    "contrasenna": "user17pass",
+    "machine": { "id": 7, "lugar": "Ubicacion 7", "bRed": false, "iBlue": 0, "iYellow": 0 },
+    "rol": "Manager"
+  },
+  {
+    "id": 18,
+    "nombre": "Manager9",
+    "contrasenna": "user18pass",
+    "machine": { "id": 8, "lugar": "Ubicacion 8", "bRed": false, "iBlue": 0, "iYellow": 0 },
+    "rol": "Manager"
+  },
+  {
+    "id": 20,
+    "nombre": "Empleado1",
+    "contrasenna": "user20pass",
+    "machine": { "id": 0, "lugar": "Ubicacion 0", "bRed": false, "iBlue": 0, "iYellow": 0 },
+    "rol": "Empleado"
+  },
+  {
+    "id": 21,
+    "nombre": "Empleado2",
+    "contrasenna": "user21pass",
+    "machine": { "id": 1, "lugar": "Ubicacion 1", "bRed": false, "iBlue": 0, "iYellow": 0 },
+    "rol": "Empleado"
+  },
+  {
+    "id": 22,
+    "nombre": "Empleado3",
+    "contrasenna": "user22pass",
+    "machine": { "id": 3, "lugar": "Ubicacion 3", "bRed": false, "iBlue": 0, "iYellow": 0 },
+    "rol": "Empleado"
+  },
+  {
+    "id": 23,
+    "nombre": "Empleado4",
+    "contrasenna": "user23pass",
+    "machine": { "id": 5, "lugar": "Ubicacion 5", "bRed": false, "iBlue": 0, "iYellow": 0 },
+    "rol": "Empleado"
+  },
+  {
+    "id": 24,
+    "nombre": "Empleado5",
+    "contrasenna": "user24pass",
+    "machine": { "id": 8, "lugar": "Ubicacion 8", "bRed": false, "iBlue": 0, "iYellow": 0 },
+    "rol": "Empleado"
+  },
+  {
+    "id": 31,
+    "nombre": "Vigilante1",
+    "contrasenna": "user31pass",
+    "machine": { "id": 0, "lugar": "Ubicacion 0", "bRed": false, "iBlue": 0, "iYellow": 0 },
+    "rol": "Vigilante"
+  },
+  {
+    "id": 32,
+    "nombre": "Vigilante2",
+    "contrasenna": "user32pass",
+    "machine": { "id": 1, "lugar": "Ubicacion 1", "bRed": false, "iBlue": 0, "iYellow": 0 },
+    "rol": "Vigilante"
+  },
+  {
+    "id": 33,
+    "nombre": "Vigilante3",
+    "contrasenna": "user33pass",
+    "machine": { "id": 2, "lugar": "Ubicacion 2", "bRed": false, "iBlue": 0, "iYellow": 0 },
+    "rol": "Vigilante"
+  },
+  {
+    "id": 34,
+    "nombre": "Vigilante4",
+    "contrasenna": "user34pass",
+    "machine": { "id": 3, "lugar": "Ubicacion 3", "bRed": false, "iBlue": 0, "iYellow": 0 },
+    "rol": "Vigilante"
+  },
+  {
+    "id": 35,
+    "nombre": "Vigilante5",
+    "contrasenna": "user35pass",
+    "machine": { "id": 4, "lugar": "Ubicacion 4", "bRed": false, "iBlue": 0, "iYellow": 0 },
+    "rol": "Vigilante"
+  },
+  {
+    "id": 36,
+    "nombre": "Vigilante6",
+    "contrasenna": "user36pass",
+    "machine": { "id": 5, "lugar": "Ubicacion 5", "bRed": false, "iBlue": 0, "iYellow": 0 },
+    "rol": "Vigilante"
+  },
+  {
+    "id": 37,
+    "nombre": "Vigilante7",
+    "contrasenna": "user37pass",
+    "machine": { "id": 6, "lugar": "Ubicacion 6", "bRed": false, "iBlue": 0, "iYellow": 0 },
+    "rol": "Vigilante"
+  },
+  {
+    "id": 38,
+    "nombre": "Vigilante8",
+    "contrasenna": "user38pass",
+    "machine": { "id": 7, "lugar": "Ubicacion 7", "bRed": false, "iBlue": 0, "iYellow": 0 },
+    "rol": "Vigilante"
+  },
+  {
+    "id": 39,
+    "nombre": "Vigilante9",
+    "contrasenna": "user39pass",
+    "machine": { "id": 8, "lugar": "Ubicacion 8", "bRed": false, "iBlue": 0, "iYellow": 0 },
+    "rol": "Vigilante"
+  }
+]

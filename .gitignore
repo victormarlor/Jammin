@@ -1,0 +1,5 @@
+# Archivos de configuración con credenciales reales
+jammin/config.properties
+arduino/config.h
+# Carpetas generadas automáticamente
+jammin/bin/

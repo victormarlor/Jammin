@@ -1,0 +1,19 @@
+# Auto-detect text files and ensure LF line endings in the repo
+* text=auto eol=lf
+
+# Treat Arduino and Java source files as text
+*.ino text
+*.h text
+*.cpp text
+*.java text
+*.json text
+*.md text
+*.properties text
+
+# Binary files (don't diff)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.stl binary
+*.bin binary

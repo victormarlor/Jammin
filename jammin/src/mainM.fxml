@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Slider?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="450.0" prefWidth="800.0" styleClass="background_machine" stylesheets="@application/application.css" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <GridPane layoutX="237.0" layoutY="175.0" prefHeight="230.0" prefWidth="471.0" AnchorPane.bottomAnchor="45.0" AnchorPane.leftAnchor="237.0" AnchorPane.rightAnchor="92.0" AnchorPane.topAnchor="175.0">
+        <columnConstraints>
+          <ColumnConstraints hgrow="SOMETIMES" maxWidth="158.0" minWidth="10.0" prefWidth="158.0" />
+          <ColumnConstraints hgrow="SOMETIMES" maxWidth="263.0" minWidth="10.0" prefWidth="205.0" />
+            <ColumnConstraints hgrow="SOMETIMES" maxWidth="152.0" minWidth="10.0" prefWidth="89.0" />
+            <ColumnConstraints hgrow="SOMETIMES" maxWidth="152.0" minWidth="10.0" prefWidth="100.0" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints maxHeight="93.0" minHeight="10.0" prefHeight="84.0" vgrow="SOMETIMES" />
+          <RowConstraints maxHeight="163.0" minHeight="0.0" prefHeight="98.0" vgrow="SOMETIMES" />
+          <RowConstraints maxHeight="183.0" minHeight="10.0" prefHeight="99.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <ImageView fx:id="imagenBlue" fitHeight="46.0" fitWidth="58.0" pickOnBounds="true" preserveRatio="true" GridPane.halignment="CENTER" GridPane.rowIndex="1" GridPane.valignment="CENTER">
+               <image>
+                  <Image url="@application/altavoz.png" />
+               </image>
+               <GridPane.margin>
+                  <Insets />
+               </GridPane.margin>
+            </ImageView>
+            <ImageView fx:id="imagenRed" fitHeight="62.0" fitWidth="55.0" pickOnBounds="true" preserveRatio="true" GridPane.halignment="CENTER" GridPane.valignment="CENTER">
+               <image>
+                  <Image url="@application/alarma.png" />
+               </image>
+               <GridPane.margin>
+                  <Insets />
+               </GridPane.margin>
+            </ImageView>
+            <ImageView fx:id="imagenYellow" fitHeight="71.0" fitWidth="36.0" pickOnBounds="true" preserveRatio="true" GridPane.halignment="CENTER" GridPane.rowIndex="2" GridPane.valignment="CENTER">
+               <image>
+                  <Image url="@application/bombilla.png" />
+               </image>
+               <GridPane.margin>
+                  <Insets />
+               </GridPane.margin>
+            </ImageView>
+            <Slider fx:id="sliderBlue" majorTickUnit="10.0" minorTickCount="100" onMouseDragged="#activarB" prefHeight="80.0" prefWidth="217.0" showTickMarks="true" styleClass="slider_azul" stylesheets="@application/application.css" GridPane.columnIndex="1" GridPane.halignment="CENTER" GridPane.rowIndex="1" GridPane.valignment="CENTER">
+               <GridPane.margin>
+                  <Insets />
+               </GridPane.margin></Slider>
+            <Slider fx:id="sliderYellow" majorTickUnit="10.0" minorTickCount="100" onMouseDragged="#activarY" showTickMarks="true" styleClass="slider_amarillo" stylesheets="@application/application.css" GridPane.columnIndex="1" GridPane.rowIndex="2">
+               <GridPane.margin>
+                  <Insets />
+               </GridPane.margin></Slider>
+            <ImageView fitHeight="57.0" fitWidth="61.0" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="1" GridPane.halignment="CENTER" GridPane.valignment="CENTER" />
+            <Button fx:id="ButtonInfoR" mnemonicParsing="false" onAction="#mostrarInfoR" stylesheets="@application/application.css" text="Info" GridPane.columnIndex="2" GridPane.halignment="CENTER" GridPane.valignment="CENTER" />
+            <Button fx:id="ButtonInfoB" mnemonicParsing="false" onAction="#mostrarInfoB" stylesheets="@application/application.css" text="Info" GridPane.columnIndex="2" GridPane.halignment="CENTER" GridPane.rowIndex="1" GridPane.valignment="CENTER" />
+            <Button fx:id="ButtonInfoY" mnemonicParsing="false" onAction="#mostrarInfoY" stylesheets="@application/application.css" text="Info" GridPane.columnIndex="2" GridPane.halignment="CENTER" GridPane.rowIndex="2" GridPane.valignment="CENTER" />
+            <Button fx:id="ButtonActivarR" mnemonicParsing="false" onAction="#activarR" prefHeight="55.0" prefWidth="60.0" GridPane.columnIndex="1" GridPane.halignment="CENTER" GridPane.valignment="CENTER">
+               <GridPane.margin>
+                  <Insets />
+               </GridPane.margin>
+            </Button>
+            <Label fx:id="labelB" styleClass="text_color_blue" stylesheets="@application/application.css" textFill="#9b9b9b" GridPane.columnIndex="1" GridPane.halignment="CENTER" GridPane.rowIndex="1">
+               <GridPane.margin>
+                  <Insets top="30.0" />
+               </GridPane.margin>
+            </Label>
+            <Label fx:id="labelY" styleClass="text_color_yellow" stylesheets="@application/application.css" textFill="#9b9b9b" GridPane.columnIndex="1" GridPane.halignment="CENTER" GridPane.rowIndex="2">
+               <GridPane.margin>
+                  <Insets top="30.0" />
+               </GridPane.margin>
+            </Label>
+            <Button fx:id="buttonManual" mnemonicParsing="false" onAction="#cambiarManualAuto" text="O/I" GridPane.columnIndex="3" />
+            <Label fx:id="labelAutoManual" textFill="WHITE" GridPane.columnIndex="3" GridPane.rowIndex="1" />
+            <Button fx:id="buttonUpdate" mnemonicParsing="false" onAction="#actualizar" text="Actualizar" GridPane.columnIndex="3" GridPane.rowIndex="2" />
+         </children>
+      </GridPane>
+      <GridPane alignment="TOP_RIGHT" layoutX="144.0" layoutY="135.0" prefHeight="28.0" prefWidth="223.0">
+        <columnConstraints>
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <Label fx:id="labelMenuM" text="Menú principal - Manager" textFill="#9b9b9b" GridPane.halignment="CENTER" GridPane.valignment="TOP">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Label>
+         </children>
+      </GridPane>
+      <GridPane layoutX="400.0" layoutY="126.0" prefHeight="46.0" prefWidth="300.0" styleClass="background_white" AnchorPane.leftAnchor="400.0" AnchorPane.topAnchor="126.0">
+        <columnConstraints>
+          <ColumnConstraints hgrow="SOMETIMES" maxWidth="107.0" minWidth="10.0" prefWidth="60.0" />
+          <ColumnConstraints hgrow="SOMETIMES" maxWidth="247.0" minWidth="10.0" prefWidth="240.0" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints maxHeight="25.0" minHeight="10.0" prefHeight="22.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="39.0" minHeight="10.0" prefHeight="24.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <Label fx:id="labelNombreManager" textFill="#9b9b9b" GridPane.columnIndex="1" GridPane.halignment="LEFT">
+               <padding>
+                  <Insets left="10.0" />
+               </padding></Label>
+            <Label text="Calle:" textFill="#9b9b9b" GridPane.halignment="RIGHT" GridPane.rowIndex="1" />
+            <Label fx:id="labelCalle" textFill="#9b9b9b" GridPane.columnIndex="1" GridPane.halignment="LEFT" GridPane.rowIndex="1">
+               <padding>
+                  <Insets left="10.0" />
+               </padding></Label>
+            <Label text="Nombre:" textFill="#9b9b9b" />
+         </children>
+      </GridPane>
+      <ImageView fx:id="skeleton" fitHeight="230.0" fitWidth="530.0" layoutX="61.0" layoutY="175.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@application/logo3d.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="skeletonBlue" fitHeight="230.0" fitWidth="530.0" layoutX="61.0" layoutY="175.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@application/circuloAzul.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="skeletonRed" fitHeight="175.0" fitWidth="175.0" layoutX="78.0" layoutY="212.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@application/lunasRojas.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="skeletonYellow" fitHeight="175.0" fitWidth="177.0" layoutX="78.0" layoutY="222.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@application/trianguloAmarillo.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="jamminLogo" fitHeight="108.0" fitWidth="438.0" layoutX="181.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@application/jaminnTexto.png" />
+         </image>
+      </ImageView>
+      <GridPane layoutX="108.0" layoutY="390.0" AnchorPane.bottomAnchor="30.0" AnchorPane.leftAnchor="110.0" AnchorPane.rightAnchor="590.0">
+        <columnConstraints>
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <Button fx:id="buttonCorreo" mnemonicParsing="false" onAction="#irMailMain" text="Correo" />
+         </children>
+      </GridPane>
+   </children>
+</AnchorPane>

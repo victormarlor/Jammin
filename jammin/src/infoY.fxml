@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+
+<AnchorPane prefHeight="450.0" prefWidth="800.0" styleClass="background_machine" stylesheets="@application/application.css" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <GridPane layoutX="432.0" layoutY="12.0" prefHeight="165.0" prefWidth="222.0" AnchorPane.bottomAnchor="273.0" AnchorPane.leftAnchor="432.0" AnchorPane.rightAnchor="146.0" AnchorPane.topAnchor="12.0">
+        <columnConstraints>
+          <ColumnConstraints hgrow="SOMETIMES" maxWidth="390.0" minWidth="10.0" prefWidth="327.0" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <ImageView fx:id="jamminLogo" fitHeight="81.0" fitWidth="343.0" GridPane.halignment="CENTER" GridPane.valignment="CENTER">
+               <image>
+                  <Image url="@application/jaminnTexto.png" />
+               </image>
+            </ImageView>
+            <Label fx:id="labelTitulo" text="Technic Service" textFill="#9b9b9b" GridPane.halignment="CENTER" GridPane.rowIndex="1" GridPane.valignment="CENTER" />
+         </children>
+      </GridPane>
+      <GridPane layoutX="337.0" layoutY="150.0" prefHeight="84.0" prefWidth="127.0" AnchorPane.leftAnchor="337.0" AnchorPane.rightAnchor="336.0">
+        <columnConstraints>
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints maxHeight="99.5999969482422" minHeight="10.0" prefHeight="75.0" vgrow="SOMETIMES" />
+          <RowConstraints maxHeight="94.0" minHeight="10.0" prefHeight="76.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <ImageView fx:id="imagenYellow" fitHeight="64.0" fitWidth="32.0" GridPane.halignment="CENTER" GridPane.valignment="CENTER">
+               <image>
+                  <Image url="@application/bombilla.png" />
+               </image>
+            </ImageView>
+            <Label fx:id="labelLuz" prefHeight="36.0" prefWidth="132.0" styleClass="border_color_yellow" stylesheets="@application/application.css" text="Luz" textFill="#9b9b9b" GridPane.halignment="CENTER" GridPane.rowIndex="1" GridPane.valignment="CENTER">
+               <padding>
+                  <Insets left="50.0" />
+               </padding>
+            </Label>
+         </children>
+      </GridPane>
+      <GridPane layoutX="249.0" layoutY="293.0" prefHeight="99.0" prefWidth="599.0" AnchorPane.bottomAnchor="126.0" AnchorPane.leftAnchor="249.0" AnchorPane.rightAnchor="117.0">
+        <columnConstraints>
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints maxHeight="260.0" minHeight="10.0" prefHeight="260.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <Label fx:id="labelTexto" prefHeight="124.0" prefWidth="760.0" styleClass="border_color_yellow" stylesheets="@application/application.css" textFill="WHITE" wrapText="true" GridPane.halignment="CENTER" GridPane.valignment="CENTER" />
+         </children>
+      </GridPane>
+      <GridPane layoutX="107.0" layoutY="382.0">
+        <columnConstraints>
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <Button fx:id="buttonVolver" mnemonicParsing="false" onAction="#volver" text="Volver">
+               <GridPane.margin>
+                  <Insets left="20.0" />
+               </GridPane.margin>
+            </Button>
+         </children>
+      </GridPane>
+      <GridPane layoutX="421.0" layoutY="382.0">
+        <columnConstraints>
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <Button fx:id="buttonJapones" mnemonicParsing="false" onAction="#cambiarIdiomaJap" text="日本語" GridPane.columnIndex="2" />
+            <Button fx:id="buttonEspannol" mnemonicParsing="false" onAction="#cambiarIdiomaEsp" text="Español" />
+            <Button fx:id="buttonEnglish" mnemonicParsing="false" onAction="#cambiarIdiomaEng" text="English" GridPane.columnIndex="1" />
+         </children>
+      </GridPane>
+      <ImageView fx:id="logo" fitHeight="130.0" fitWidth="127.0" layoutX="69.0" layoutY="210.0">
+         <image>
+            <Image url="@application/logo3d.png" />
+         </image>
+      </ImageView>
+   </children>
+</AnchorPane>

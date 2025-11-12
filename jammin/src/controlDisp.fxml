@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="450.0" prefWidth="800.0" styleClass="background_machine" stylesheets="@application/application.css" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <GridPane layoutX="300.0" layoutY="25.0" AnchorPane.leftAnchor="100.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="125.0">
+        <columnConstraints>
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <Label text="Control de dispositivos - Director" textFill="WHITE">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Label>
+            <Label fx:id="nombreDirector" prefHeight="17.0" prefWidth="169.0" GridPane.columnIndex="1" />
+            <Label fx:id="labelTitulo" text="Technic Service" textFill="#979797" GridPane.columnIndex="1" />
+         </children>
+      </GridPane>
+      <GridPane layoutX="292.0" layoutY="11.0" prefHeight="263.0" prefWidth="600.0" AnchorPane.bottomAnchor="30.0" AnchorPane.leftAnchor="100.0" AnchorPane.rightAnchor="100.0">
+        <columnConstraints>
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints maxHeight="134.0" minHeight="10.0" prefHeight="134.0" vgrow="SOMETIMES" />
+          <RowConstraints maxHeight="144.0" minHeight="10.0" prefHeight="38.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="111.0" minHeight="10.0" prefHeight="36.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="55.0" minHeight="9.0" prefHeight="29.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <ImageView fx:id="skeleton1" fitHeight="179.0" fitWidth="179.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@application/logo3d.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="sensorAmarillo1" fitHeight="135.0" fitWidth="141.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@application/trianguloAmarillo.png" />
+               </image>
+               <GridPane.margin>
+                  <Insets left="13.0" top="26.0" />
+               </GridPane.margin>
+            </ImageView>
+            <ImageView fx:id="sensorAzul1" fitHeight="179.0" fitWidth="179.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@application/circuloAzul.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="sensorRojo1" fitHeight="135.0" fitWidth="141.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@application/lunasRojas.png" />
+               </image>
+               <GridPane.margin>
+                  <Insets left="13.0" top="14.0" />
+               </GridPane.margin>
+            </ImageView>
+            <ImageView fx:id="skeleton2" fitHeight="179.0" fitWidth="227.0" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="1">
+               <image>
+                  <Image url="@application/logo3d.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="sensorAmarillo2" fitHeight="135.0" fitWidth="141.0" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="1">
+               <image>
+                  <Image url="@application/trianguloAmarillo.png" />
+               </image>
+               <GridPane.margin>
+                  <Insets left="13.0" top="26.0" />
+               </GridPane.margin>
+            </ImageView>
+            <ImageView fx:id="sensorAzul2" fitHeight="179.0" fitWidth="179.0" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="1">
+               <image>
+                  <Image url="@application/circuloAzul.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="sensorRojo2" fitHeight="135.0" fitWidth="162.0" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="1">
+               <image>
+                  <Image url="@application/lunasRojas.png" />
+               </image>
+               <GridPane.margin>
+                  <Insets left="13.0" top="15.0" />
+               </GridPane.margin>
+            </ImageView>
+            <ImageView fx:id="skeleton13" fitHeight="179.0" fitWidth="227.0" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="2">
+               <image>
+                  <Image url="@application/logo3d.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="sensorAmarillo3" fitHeight="135.0" fitWidth="134.0" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="2">
+               <image>
+                  <Image url="@application/trianguloAmarillo.png" />
+               </image>
+               <GridPane.margin>
+                  <Insets left="15.0" top="26.0" />
+               </GridPane.margin>
+            </ImageView>
+            <ImageView fx:id="sensorAzul3" fitHeight="179.0" fitWidth="179.0" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="2">
+               <image>
+                  <Image url="@application/circuloAzul.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="sensorRojo3" fitHeight="129.0" fitWidth="135.0" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="2">
+               <image>
+                  <Image url="@application/lunasRojas.png" />
+               </image>
+               <GridPane.margin>
+                  <Insets left="17.0" top="15.0" />
+               </GridPane.margin>
+            </ImageView>
+            <Button fx:id="buttonSensor1" mnemonicParsing="false" onAction="#verSensor1" text="Ver dispositivo" GridPane.rowIndex="2" />
+            <Button fx:id="buttonSensor2" mnemonicParsing="false" onAction="#verSensor2" text="Ver dispositivo" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+            <Label fx:id="labelMachine1" textFill="WHITE" GridPane.rowIndex="1" />
+            <Label fx:id="labelMachine2" layoutX="10.0" layoutY="122.0" textFill="WHITE" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+            <Label fx:id="labelMachine3" layoutX="10.0" layoutY="122.0" textFill="WHITE" GridPane.columnIndex="2" GridPane.rowIndex="1" />
+            <Button fx:id="buttonSensor3" mnemonicParsing="false" onAction="#verSensor3" text="Ver dispositivo" GridPane.columnIndex="2" GridPane.rowIndex="2" />
+            <Button fx:id="buttonUpdate" mnemonicParsing="false" onAction="#actualizar" text="Actualizar" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+            <Label fx:id="labelActualizar" textFill="WHITE" GridPane.columnIndex="2" GridPane.rowIndex="3" />
+            <Button fx:id="buttonCorreo" mnemonicParsing="false" onAction="#funcionCorreo" text="Correo" GridPane.rowIndex="3" />
+         </children>
+      </GridPane>
+   </children>
+</AnchorPane>

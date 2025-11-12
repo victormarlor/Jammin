@@ -1,0 +1,141 @@
+.background_machine{
+    -fx-background-image: url("fondoMaquinas.png");
+    -fx-background-repeat: stretch;
+    -fx-background-size: cover;
+
+}
+
+.background_basic{
+    -fx-background-image: url("fondoDePantalla.png");
+    -fx-background-repeat: stretch;
+    -fx-background-size: cover;
+
+}
+
+.background_login{
+    -fx-background-image: url("fondoDeLogin.png");
+    -fx-background-repeat: stretch;
+    -fx-background-size: cover;
+}
+
+.button {
+    -fx-background-color: #4d4d4d;
+	-fx-text-fill: #b9b9b9;
+}
+
+.scroll-pane {
+    -fx-background-color: #4d4d4d; /* Cambia el color de fondo según tus necesidades */
+}
+
+.button:pressed {
+	-fx-backgroung-color: #B5B2B2;
+-fx-effect: dropshadow(three-pass-box, #FFFFFF, 10, 0, 0, 0);
+}
+
+.button:hover {
+    -fx-effect: dropshadow(glow, #FFFFFF, 10, 0, 0, 0); /*AVISO*/
+    -fx-background-color: #5a5a5a;
+}
+
+.choicebox {
+    -fx-background-color: #4d4d4d;
+	-fx-text-fill: #b9b9b9;
+}
+
+.choicebox:pressed {
+	-fx-background-color: #B5B2B2;
+    -fx-effect: dropshadow(three-pass-box, #FFFFFF, 10, 0, 0, 0);
+}
+
+.choicebox:hover {
+    -fx-effect: dropshadow(glow, #FFFFFF, 10, 0, 0, 0); /*AVISO*/
+    -fx-background-color: #5a5a5a;
+}
+
+.rellenable {
+    -fx-background-color: #4d4d4d;
+    -fx-text-fill: #979797;
+}
+
+/* estilo del slider */
+.slider_red {
+    -fx-background-color: transparent;
+    -fx-padding: 10px;
+}
+
+.slider_red .thumb {
+    -fx-background-color: transparent;
+    -fx-background-image: url("logo3d.png");
+    -fx-background-size: cover;
+    -fx-background-radius: 0;
+    -fx-padding: 0;
+	-fx-pref-width: 50;
+	-fx-pref-height: 50;
+    -fx-background-size: 50px 50px;
+    -fx-background-position: left center;
+}
+
+/* estilo de la barra del slider */
+.slider_red .track {
+    -fx-background-color:
+        linear-gradient(from 0% 0% to 100% 0%, 
+            #880000 0%, #FF0000 50%, #FF4444 100%);
+    -fx-background-insets: 0, 1, 2;
+    -fx-background-radius: 10px;
+    -fx-padding: 1px;
+}
+
+.slider_amarillo {
+    -fx-background-color: transparent;
+    -fx-padding: 10px;
+}
+
+.slider_amarillo .thumb {
+    -fx-background-color: transparent;
+    -fx-background-image: url("logo3d.png");
+    -fx-background-size: cover;
+    -fx-background-radius: 0;
+    -fx-padding: 0;
+	-fx-pref-width: 50;
+	-fx-pref-height: 50;
+    -fx-background-size: 50px 50px;
+    -fx-background-position: left center;
+}
+
+/* estilo de la barra del slider */
+.slider_amarillo .track {
+    -fx-background-color:
+        linear-gradient(from 0% 0% to 100% 0%, 
+            #a58c00 0%, #ffe100 50%, #feffb5 100%);
+    -fx-background-insets: 0, 1, 2;
+    -fx-background-radius: 10px;
+    -fx-padding: 1px;
+}
+
+.slider_azul {
+    -fx-background-color: transparent;
+    -fx-padding: 10px;
+}
+
+.slider_azul .thumb {
+    -fx-background-color: transparent;
+    -fx-background-image: url("logo3d.png");
+    -fx-background-size: cover;
+    -fx-background-radius: 0;
+    -fx-padding: 0;
+	-fx-pref-width: 50;
+	-fx-pref-height: 50;
+    -fx-background-size: 50px 50px;
+    -fx-background-position: left center;
+}
+
+
+/* estilo de la barra del slider */
+.slider_azul .track {
+    -fx-background-color:
+        linear-gradient(from 0% 0% to 100% 0%, 
+            #184a90 0%, #3c6cbf 50%, #6ea3ff 100%);
+    -fx-background-insets: 0, 1, 2;
+    -fx-background-radius: 10px;
+    -fx-padding: 1px;
+}
